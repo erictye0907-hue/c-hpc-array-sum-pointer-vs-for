@@ -1,0 +1,1 @@
+# c-hpc-array-sum-pointer-vs-for
